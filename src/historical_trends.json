@@ -1,10 +1,10 @@
 {
   "naver_trends": {
-    "updated": "2026.12.30",
+    "updated": "2026.12.31",
     "category": "여성의류",
     "period": {
-      "start": "2026-12-23",
-      "end": "2026-12-29"
+      "start": "2026-12-24",
+      "end": "2026-12-30"
     },
     "keywords": [
       {
@@ -33,21 +33,21 @@
       },
       {
         "rank": 5,
-        "keyword": "에고이스트",
-        "prevRank": 5,
-        "delta": 0
+        "keyword": "여성패딩바지",
+        "prevRank": 7,
+        "delta": 2
       },
       {
         "rank": 6,
-        "keyword": "여자무스탕",
-        "prevRank": 6,
-        "delta": 0
+        "keyword": "에고이스트",
+        "prevRank": 5,
+        "delta": -1
       },
       {
         "rank": 7,
-        "keyword": "여성패딩바지",
-        "prevRank": 7,
-        "delta": 0
+        "keyword": "여자무스탕",
+        "prevRank": 6,
+        "delta": -1
       },
       {
         "rank": 8,
@@ -63,177 +63,177 @@
       },
       {
         "rank": 10,
-        "keyword": "여성코트",
-        "prevRank": 10,
-        "delta": 0
+        "keyword": "에고이스트패딩",
+        "prevRank": 12,
+        "delta": 2
       },
       {
         "rank": 11,
-        "keyword": "듀엘패딩",
-        "prevRank": 11,
-        "delta": 0
+        "keyword": "버버리패딩",
+        "prevRank": 15,
+        "delta": 4
       },
       {
         "rank": 12,
-        "keyword": "에고이스트패딩",
-        "prevRank": 12,
-        "delta": 0
+        "keyword": "듀엘패딩",
+        "prevRank": 11,
+        "delta": -1
       },
       {
         "rank": 13,
-        "keyword": "올리비아로렌",
-        "prevRank": 14,
-        "delta": 1
+        "keyword": "여성코트",
+        "prevRank": 10,
+        "delta": -3
       },
       {
         "rank": 14,
         "keyword": "경량패딩",
-        "prevRank": 13,
-        "delta": -1
+        "prevRank": 14,
+        "delta": 0
       },
       {
         "rank": 15,
-        "keyword": "버버리패딩",
-        "prevRank": 17,
-        "delta": 2
+        "keyword": "잇미샤코트",
+        "prevRank": 16,
+        "delta": 1
       },
       {
         "rank": 16,
-        "keyword": "잇미샤코트",
-        "prevRank": 15,
-        "delta": -1
+        "keyword": "올리비아로렌",
+        "prevRank": 13,
+        "delta": -3
       },
       {
         "rank": 17,
         "keyword": "원피스",
-        "prevRank": 16,
-        "delta": -1
+        "prevRank": 17,
+        "delta": 0
       },
       {
         "rank": 18,
-        "keyword": "캐시미어코트",
-        "prevRank": 18,
-        "delta": 0
+        "keyword": "밍크코트",
+        "prevRank": 21,
+        "delta": 3
       },
       {
         "rank": 19,
-        "keyword": "코트",
-        "prevRank": 19,
-        "delta": 0
+        "keyword": "캐시미어코트",
+        "prevRank": 18,
+        "delta": -1
       },
       {
         "rank": 20,
-        "keyword": "여성롱코트",
-        "prevRank": 20,
-        "delta": 0
+        "keyword": "코트",
+        "prevRank": 19,
+        "delta": -1
       },
       {
         "rank": 21,
-        "keyword": "밍크코트",
-        "prevRank": 23,
-        "delta": 2
+        "keyword": "여성롱코트",
+        "prevRank": 20,
+        "delta": -1
       },
       {
         "rank": 22,
         "keyword": "써스데이아일랜드",
-        "prevRank": 24,
-        "delta": 2
+        "prevRank": 22,
+        "delta": 0
       },
       {
         "rank": 23,
         "keyword": "트위드자켓",
-        "prevRank": 21,
-        "delta": -2
-      },
-      {
-        "rank": 24,
-        "keyword": "하프코트",
-        "prevRank": 22,
-        "delta": -2
-      },
-      {
-        "rank": 25,
-        "keyword": "롱코트",
-        "prevRank": 25,
+        "prevRank": 23,
         "delta": 0
       },
       {
+        "rank": 24,
+        "keyword": "롱코트",
+        "prevRank": 25,
+        "delta": 1
+      },
+      {
+        "rank": 25,
+        "keyword": "하프코트",
+        "prevRank": 24,
+        "delta": -1
+      },
+      {
         "rank": 26,
-        "keyword": "진도모피",
+        "keyword": "뽀글이자켓",
         "prevRank": 30,
         "delta": 4
       },
       {
         "rank": 27,
-        "keyword": "로보무스탕",
-        "prevRank": 31,
-        "delta": 4
+        "keyword": "진도모피",
+        "prevRank": 26,
+        "delta": -1
       },
       {
         "rank": 28,
         "keyword": "베네통",
-        "prevRank": 32,
-        "delta": 4
+        "prevRank": 28,
+        "delta": 0
       },
       {
         "rank": 29,
-        "keyword": "듀엘코트",
-        "prevRank": 34,
-        "delta": 5
+        "keyword": "올리비아로렌패딩",
+        "prevRank": 35,
+        "delta": 6
       },
       {
         "rank": 30,
-        "keyword": "뽀글이자켓",
-        "prevRank": 28,
-        "delta": -2
+        "keyword": "듀엘코트",
+        "prevRank": 29,
+        "delta": -1
       },
       {
         "rank": 31,
-        "keyword": "쉬즈미스코트",
+        "keyword": "로보무스탕",
         "prevRank": 27,
         "delta": -4
       },
       {
         "rank": 32,
-        "keyword": "니트원피스",
-        "prevRank": 26,
-        "delta": -6
+        "keyword": "쉬즈미스코트",
+        "prevRank": 31,
+        "delta": -1
       },
       {
         "rank": 33,
-        "keyword": "니트",
-        "prevRank": 29,
-        "delta": -4
+        "keyword": "잇미샤패딩",
+        "prevRank": 36,
+        "delta": 3
       },
       {
         "rank": 34,
         "keyword": "뉴발란스패딩",
-        "prevRank": 37,
-        "delta": 3
+        "prevRank": 34,
+        "delta": 0
       },
       {
         "rank": 35,
-        "keyword": "올리비아로렌패딩",
+        "keyword": "니트",
         "prevRank": 33,
         "delta": -2
       },
       {
         "rank": 36,
-        "keyword": "잇미샤패딩",
-        "prevRank": 42,
-        "delta": 6
+        "keyword": "니트원피스",
+        "prevRank": 32,
+        "delta": -4
       },
       {
         "rank": 37,
-        "keyword": "에르노",
-        "prevRank": 41,
-        "delta": 4
+        "keyword": "여성가디건",
+        "prevRank": 38,
+        "delta": 1
       },
       {
         "rank": 38,
-        "keyword": "여성가디건",
-        "prevRank": 38,
-        "delta": 0
+        "keyword": "에르노",
+        "prevRank": 37,
+        "delta": -1
       },
       {
         "rank": 39,
@@ -243,372 +243,2636 @@
       },
       {
         "rank": 40,
-        "keyword": "여성하프코트",
-        "prevRank": 36,
-        "delta": -4
+        "keyword": "리스트코트",
+        "prevRank": 46,
+        "delta": 6
       },
       {
         "rank": 41,
-        "keyword": "김장조끼",
-        "prevRank": 35,
-        "delta": -6
+        "keyword": "여성하프코트",
+        "prevRank": 40,
+        "delta": -1
       },
       {
         "rank": 42,
         "keyword": "스튜디오톰보이",
-        "prevRank": 40,
-        "delta": -2
+        "prevRank": 42,
+        "delta": 0
       },
       {
         "rank": 43,
-        "keyword": "시슬리패딩",
-        "prevRank": 44,
-        "delta": 1
+        "keyword": "듀엘",
+        "prevRank": 50,
+        "delta": 7
       },
       {
         "rank": 44,
-        "keyword": "밍크자켓",
-        "prevRank": 43,
-        "delta": -1
+        "keyword": "김장조끼",
+        "prevRank": 41,
+        "delta": -3
       },
       {
         "rank": 45,
         "keyword": "보브패딩",
-        "prevRank": 47,
-        "delta": 2
+        "prevRank": 45,
+        "delta": 0
       },
       {
         "rank": 46,
-        "keyword": "리스트코트",
-        "prevRank": 48,
-        "delta": 2
+        "keyword": "시슬리패딩",
+        "prevRank": 43,
+        "delta": -3
       },
       {
         "rank": 47,
         "keyword": "베네통패딩",
-        "prevRank": 50,
-        "delta": 3
+        "prevRank": 47,
+        "delta": 0
       },
       {
         "rank": 48,
         "keyword": "bcbg패딩",
-        "prevRank": 45,
-        "delta": -3
+        "prevRank": 48,
+        "delta": 0
       },
       {
         "rank": 49,
         "keyword": "잇미샤",
-        "prevRank": 46,
-        "delta": -3
+        "prevRank": 49,
+        "delta": 0
       },
       {
         "rank": 50,
-        "keyword": "듀엘",
-        "prevRank": 51,
-        "delta": 1
-      },
-      {
-        "rank": 51,
-        "keyword": "여성하프패딩",
-        "prevRank": 52,
-        "delta": 1
-      },
-      {
-        "rank": 52,
-        "keyword": "여성패딩조끼",
-        "prevRank": 49,
-        "delta": -3
-      },
-      {
-        "rank": 53,
-        "keyword": "코오롱패딩",
-        "prevRank": 54,
-        "delta": 1
-      },
-      {
-        "rank": 54,
-        "keyword": "모조에스핀",
-        "prevRank": 60,
-        "delta": 6
-      },
-      {
-        "rank": 55,
-        "keyword": "니트조끼",
-        "prevRank": 53,
-        "delta": -2
-      },
-      {
-        "rank": 56,
-        "keyword": "올리브데올리브패딩",
-        "prevRank": 58,
-        "delta": 2
-      },
-      {
-        "rank": 57,
-        "keyword": "쉬즈미스패딩",
-        "prevRank": 59,
-        "delta": 2
-      },
-      {
-        "rank": 58,
-        "keyword": "올리브데올리브",
-        "prevRank": 61,
-        "delta": 3
-      },
-      {
-        "rank": 59,
-        "keyword": "쉬즈미스",
-        "prevRank": 70,
-        "delta": 11
-      },
-      {
-        "rank": 60,
-        "keyword": "겨울원피스",
-        "prevRank": 56,
-        "delta": -4
-      },
-      {
-        "rank": 61,
-        "keyword": "온앤온패딩",
-        "prevRank": 65,
-        "delta": 4
-      },
-      {
-        "rank": 62,
-        "keyword": "여성패딩코트",
-        "prevRank": 55,
-        "delta": -7
-      },
-      {
-        "rank": 63,
-        "keyword": "페이크퍼자켓",
-        "prevRank": 57,
+        "keyword": "밍크자켓",
+        "prevRank": 44,
         "delta": -6
       },
       {
-        "rank": 64,
-        "keyword": "시슬리",
-        "prevRank": 68,
+        "rank": 51,
+        "keyword": "코오롱패딩",
+        "prevRank": 53,
+        "delta": 2
+      },
+      {
+        "rank": 52,
+        "keyword": "여성하프패딩",
+        "prevRank": 51,
+        "delta": -1
+      },
+      {
+        "rank": 53,
+        "keyword": "쉬즈미스패딩",
+        "prevRank": 57,
         "delta": 4
+      },
+      {
+        "rank": 54,
+        "keyword": "여성패딩조끼",
+        "prevRank": 52,
+        "delta": -2
+      },
+      {
+        "rank": 55,
+        "keyword": "올리브데올리브패딩",
+        "prevRank": 56,
+        "delta": 1
+      },
+      {
+        "rank": 56,
+        "keyword": "모조에스핀",
+        "prevRank": 54,
+        "delta": -2
+      },
+      {
+        "rank": 57,
+        "keyword": "여성패딩코트",
+        "prevRank": 62,
+        "delta": 5
+      },
+      {
+        "rank": 58,
+        "keyword": "쉬즈미스",
+        "prevRank": 59,
+        "delta": 1
+      },
+      {
+        "rank": 59,
+        "keyword": "니트조끼",
+        "prevRank": 55,
+        "delta": -4
+      },
+      {
+        "rank": 60,
+        "keyword": "온앤온패딩",
+        "prevRank": 61,
+        "delta": 1
+      },
+      {
+        "rank": 61,
+        "keyword": "올리브데올리브",
+        "prevRank": 58,
+        "delta": -3
+      },
+      {
+        "rank": 62,
+        "keyword": "겨울원피스",
+        "prevRank": 60,
+        "delta": -2
+      },
+      {
+        "rank": 63,
+        "keyword": "시슬리",
+        "prevRank": 64,
+        "delta": 1
+      },
+      {
+        "rank": 64,
+        "keyword": "베네통니트",
+        "prevRank": 66,
+        "delta": 2
       },
       {
         "rank": 65,
         "keyword": "패딩",
-        "prevRank": 64,
-        "delta": -1
+        "prevRank": 65,
+        "delta": 0
       },
       {
         "rank": 66,
-        "keyword": "베네통니트",
-        "prevRank": 71,
-        "delta": 5
+        "keyword": "니트셋업",
+        "prevRank": 69,
+        "delta": 3
       },
       {
         "rank": 67,
-        "keyword": "여성니트",
-        "prevRank": 62,
-        "delta": -5
-      },
-      {
-        "rank": 68,
-        "keyword": "캐시미어니트",
-        "prevRank": 63,
-        "delta": -5
-      },
-      {
-        "rank": 69,
-        "keyword": "니트셋업",
-        "prevRank": 66,
-        "delta": -3
-      },
-      {
-        "rank": 70,
-        "keyword": "지고트코트",
-        "prevRank": 77,
-        "delta": 7
-      },
-      {
-        "rank": 71,
-        "keyword": "알파카코트",
-        "prevRank": 74,
-        "delta": 3
-      },
-      {
-        "rank": 72,
         "keyword": "여성숏패딩",
-        "prevRank": 67,
-        "delta": -5
-      },
-      {
-        "rank": 73,
-        "keyword": "패딩코트",
-        "prevRank": 78,
+        "prevRank": 72,
         "delta": 5
       },
       {
-        "rank": 74,
-        "keyword": "모조에스핀코트",
-        "prevRank": 76,
-        "delta": 2
+        "rank": 68,
+        "keyword": "여성니트조끼",
+        "prevRank": 79,
+        "delta": 11
       },
       {
-        "rank": 75,
-        "keyword": "후리스",
-        "prevRank": 81,
-        "delta": 6
-      },
-      {
-        "rank": 76,
-        "keyword": "코듀로이팬츠",
+        "rank": 69,
+        "keyword": "패딩코트",
         "prevRank": 73,
+        "delta": 4
+      },
+      {
+        "rank": 70,
+        "keyword": "여성니트",
+        "prevRank": 67,
         "delta": -3
       },
       {
-        "rank": 77,
-        "keyword": "시슬리코트",
-        "prevRank": 72,
-        "delta": -5
+        "rank": 71,
+        "keyword": "캐시미어니트",
+        "prevRank": 68,
+        "delta": -3
       },
       {
-        "rank": 78,
-        "keyword": "페트레이패딩",
-        "prevRank": 88,
-        "delta": 10
-      },
-      {
-        "rank": 79,
-        "keyword": "여성니트조끼",
-        "prevRank": 87,
-        "delta": 8
-      },
-      {
-        "rank": 80,
-        "keyword": "자라",
-        "prevRank": 69,
-        "delta": -11
-      },
-      {
-        "rank": 81,
-        "keyword": "퍼조끼",
-        "prevRank": 79,
+        "rank": 72,
+        "keyword": "지고트코트",
+        "prevRank": 70,
         "delta": -2
       },
       {
-        "rank": 82,
-        "keyword": "야상패딩",
-        "prevRank": 85,
+        "rank": 73,
+        "keyword": "후리스",
+        "prevRank": 75,
+        "delta": 2
+      },
+      {
+        "rank": 74,
+        "keyword": "알파카코트",
+        "prevRank": 71,
+        "delta": -3
+      },
+      {
+        "rank": 75,
+        "keyword": "시슬리코트",
+        "prevRank": 77,
+        "delta": 2
+      },
+      {
+        "rank": 76,
+        "keyword": "퍼베스트",
+        "prevRank": 87,
+        "delta": 11
+      },
+      {
+        "rank": 77,
+        "keyword": "페트레이패딩",
+        "prevRank": 78,
+        "delta": 1
+      },
+      {
+        "rank": 78,
+        "keyword": "페이크퍼자켓",
+        "prevRank": 63,
+        "delta": -15
+      },
+      {
+        "rank": 79,
+        "keyword": "코듀로이팬츠",
+        "prevRank": 76,
+        "delta": -3
+      },
+      {
+        "rank": 80,
+        "keyword": "제시뉴욕",
+        "prevRank": 83,
         "delta": 3
       },
       {
-        "rank": 83,
-        "keyword": "제시뉴욕",
+        "rank": 81,
+        "keyword": "야상패딩",
+        "prevRank": 82,
+        "delta": 1
+      },
+      {
+        "rank": 82,
+        "keyword": "자라",
         "prevRank": 80,
-        "delta": -3
+        "delta": -2
+      },
+      {
+        "rank": 83,
+        "keyword": "버버리퀼팅자켓",
+        "prevRank": 85,
+        "delta": 2
       },
       {
         "rank": 84,
         "keyword": "온앤온코트",
-        "prevRank": 83,
-        "delta": -1
+        "prevRank": 84,
+        "delta": 0
       },
       {
         "rank": 85,
-        "keyword": "버버리퀼팅자켓",
-        "prevRank": 86,
-        "delta": 1
+        "keyword": "모조에스핀코트",
+        "prevRank": 74,
+        "delta": -11
       },
       {
         "rank": 86,
         "keyword": "케네스레이디",
-        "prevRank": 82,
-        "delta": -4
+        "prevRank": 86,
+        "delta": 0
       },
       {
         "rank": 87,
-        "keyword": "퍼베스트",
+        "keyword": "캐시미어100코트",
         "prevRank": 91,
         "delta": 4
       },
       {
         "rank": 88,
         "keyword": "숏패딩",
-        "prevRank": 75,
-        "delta": -13
+        "prevRank": 88,
+        "delta": 0
       },
       {
         "rank": 89,
-        "keyword": "여성반코트",
-        "prevRank": 90,
-        "delta": 1
+        "keyword": "라코스테패딩",
+        "prevRank": 93,
+        "delta": 4
       },
       {
         "rank": 90,
-        "keyword": "리버시블무스탕",
-        "prevRank": 94,
-        "delta": 4
+        "keyword": "여성반코트",
+        "prevRank": 89,
+        "delta": -1
       },
       {
         "rank": 91,
-        "keyword": "캐시미어100코트",
-        "prevRank": 89,
-        "delta": -2
-      },
-      {
-        "rank": 92,
-        "keyword": "듀베티카패딩",
-        "prevRank": 84,
-        "delta": -8
-      },
-      {
-        "rank": 93,
-        "keyword": "라코스테패딩",
-        "prevRank": 96,
+        "keyword": "쥬크패딩",
+        "prevRank": 94,
         "delta": 3
       },
       {
-        "rank": 94,
-        "keyword": "쥬크패딩",
-        "prevRank": 92,
+        "rank": 92,
+        "keyword": "리버시블무스탕",
+        "prevRank": 90,
         "delta": -2
       },
       {
-        "rank": 95,
-        "keyword": "샤틴",
-        "prevRank": 99,
-        "delta": 4
+        "rank": 93,
+        "keyword": "퍼조끼",
+        "prevRank": 81,
+        "delta": -12
       },
       {
-        "rank": 96,
-        "keyword": "지고트원피스",
+        "rank": 94,
+        "keyword": "샤틴",
+        "prevRank": 95,
+        "delta": 1
+      },
+      {
+        "rank": 95,
+        "keyword": "jj지고트",
         "prevRank": null,
         "delta": null
       },
       {
+        "rank": 96,
+        "keyword": "지고트원피스",
+        "prevRank": 96,
+        "delta": 0
+      },
+      {
         "rank": 97,
-        "keyword": "프라다패딩",
-        "prevRank": 98,
-        "delta": 1
+        "keyword": "리스트패딩",
+        "prevRank": null,
+        "delta": null
       },
       {
         "rank": 98,
-        "keyword": "지센패딩",
+        "keyword": "프라다패딩",
         "prevRank": 97,
         "delta": -1
       },
       {
         "rank": 99,
-        "keyword": "노르딕니트",
-        "prevRank": 93,
-        "delta": -6
+        "keyword": "듀베티카패딩",
+        "prevRank": 92,
+        "delta": -7
       },
       {
         "rank": 100,
         "keyword": "올리브데올리브코트",
-        "prevRank": 95,
-        "delta": -5
+        "prevRank": 100,
+        "delta": 0
       }
     ]
   },
+  "2026.12.31": [
+    {
+      "id": "rank_today_queenit_2",
+      "platform_rank": 1,
+      "name": "버버리 클래식 우먼 EDP 100ml",
+      "brand": "버버리",
+      "platform": "퀸잇",
+      "price": 52900,
+      "discount_rate": 57,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/46988ff4be204081a3fc2d849e6a8bc0.jpg",
+      "product_url": "https://web.queenit.kr/products/b63ef6a7d9ec6920e9e136ee37a5d339",
+      "review_count": 3971,
+      "review_rating": 4.6,
+      "base_wish": 25000,
+      "brand_pop": 90,
+      "view_count": 51600,
+      "cart_count": 3960,
+      "is_preorder": false,
+      "seasonality_match": 92,
+      "competitor_avg_price": 60835,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 2위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7.7,
+      "success_prob": 94,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 2,
+      "prediction_momentum_score": 83.7,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_ms_1",
+      "platform_rank": 2,
+      "name": "Rizz Lace Sleeveless Top (White)",
+      "brand": "플리즈노팔로우",
+      "platform": "무신사",
+      "price": 41650,
+      "img_url": "https://image.msscdn.net/images/goods_img/20261021/7577441/7577441_17925653044306_500.jpg",
+      "product_url": "https://www.musinsa.com/products/7577441",
+      "review_count": 10,
+      "base_wish": 6000,
+      "brand_pop": 93,
+      "view_count": 56800,
+      "cart_count": 4380,
+      "is_preorder": false,
+      "seasonality_match": 93,
+      "competitor_avg_price": 47897,
+      "tags": [
+        "#여성의류",
+        "#무신사",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "무신사 여성 랭킹(실시간) 1위",
+        "api.musinsa.com 스냅샷"
+      ],
+      "ai_summary": [
+        "공개 랭킹 API 기준 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.8,
+      "success_prob": 95,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "musinsa_ranking_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 1,
+      "prediction_momentum_score": 79.6,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_29cm_3",
+      "platform_rank": 3,
+      "name": "Low Straight Jean_Dark Blue",
+      "brand": "108파운드",
+      "platform": "29CM",
+      "price": 59690,
+      "discount_rate": 39,
+      "img_url": "https://img.29cm.co.kr/item/202611/11f1dda3841cbe6497a8db90c2453978.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4218737",
+      "base_wish": 9300,
+      "brand_pop": 87,
+      "view_count": 46400,
+      "cart_count": 3540,
+      "is_preorder": false,
+      "seasonality_match": 91,
+      "competitor_avg_price": 68644,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 3위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.6,
+      "success_prob": 93,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 3,
+      "prediction_momentum_score": 77.9,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_ms_3",
+      "platform_rank": 4,
+      "name": "Seah Lace Sleeveless Top (White)",
+      "brand": "플리즈노팔로우",
+      "platform": "무신사",
+      "price": 57800,
+      "img_url": "https://image.msscdn.net/images/goods_img/20260825/7160589/7160589_17878120459826_500.jpg",
+      "product_url": "https://www.musinsa.com/products/7160589",
+      "review_count": 11,
+      "base_wish": 6400,
+      "brand_pop": 87,
+      "view_count": 46400,
+      "cart_count": 3540,
+      "is_preorder": false,
+      "seasonality_match": 91,
+      "competitor_avg_price": 66470,
+      "tags": [
+        "#여성의류",
+        "#무신사",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "무신사 여성 랭킹(실시간) 3위",
+        "api.musinsa.com 스냅샷"
+      ],
+      "ai_summary": [
+        "공개 랭킹 API 기준 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.6,
+      "success_prob": 93,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "musinsa_ranking_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 3,
+      "prediction_momentum_score": 73.9,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_ms_2",
+      "platform_rank": 5,
+      "name": "Bunny ribbon halter top, Black",
+      "brand": "클리시어",
+      "platform": "무신사",
+      "price": 64300,
+      "img_url": "https://image.msscdn.net/images/goods_img/20261118/7825193/7825193_17951618232371_500.jpg",
+      "product_url": "https://www.musinsa.com/products/7825193",
+      "review_count": 3,
+      "base_wish": 3200,
+      "brand_pop": 90,
+      "view_count": 51600,
+      "cart_count": 3960,
+      "is_preorder": false,
+      "seasonality_match": 92,
+      "competitor_avg_price": 73945,
+      "tags": [
+        "#여성의류",
+        "#무신사",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "무신사 여성 랭킹(실시간) 2위",
+        "api.musinsa.com 스냅샷"
+      ],
+      "ai_summary": [
+        "공개 랭킹 API 기준 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.7,
+      "success_prob": 94,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "musinsa_ranking_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 2,
+      "prediction_momentum_score": 72.8,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_ms_6",
+      "platform_rank": 6,
+      "name": "Rose Lace Top (7color)",
+      "brand": "프로젝트 웨이브",
+      "platform": "무신사",
+      "price": 25140,
+      "img_url": "https://image.msscdn.net/images/prd_img/20260807/7021069/detail_7021069_17875364226061_500.jpg",
+      "product_url": "https://www.musinsa.com/products/7021069",
+      "review_count": 24,
+      "base_wish": 11600,
+      "brand_pop": 78,
+      "view_count": 30800,
+      "cart_count": 2280,
+      "is_preorder": false,
+      "seasonality_match": 88,
+      "competitor_avg_price": 28911,
+      "tags": [
+        "#여성의류",
+        "#무신사",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "무신사 여성 랭킹(실시간) 6위",
+        "api.musinsa.com 스냅샷"
+      ],
+      "ai_summary": [
+        "공개 랭킹 API 기준 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.2,
+      "success_prob": 90,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "musinsa_ranking_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 6,
+      "prediction_momentum_score": 71.2,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_queenit_3",
+      "platform_rank": 7,
+      "name": "[1+1+1+1] 26FW 플리스 반집업 티셔츠 4종 남성용",
+      "brand": "르까프",
+      "platform": "퀸잇",
+      "price": 39690,
+      "discount_rate": 19,
+      "img_url": "https://image.queenit.kr/asset/v1/upload/63947982944049939298f41e0e2185cc.jpg",
+      "product_url": "https://web.queenit.kr/products/8825f4b6d6d1176fb1219071f650afc7",
+      "review_count": 11,
+      "review_rating": 4.6,
+      "base_wish": 4200,
+      "brand_pop": 87,
+      "view_count": 46400,
+      "cart_count": 3540,
+      "is_preorder": false,
+      "seasonality_match": 91,
+      "competitor_avg_price": 45644,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 3위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7.6,
+      "success_prob": 93,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 3,
+      "prediction_momentum_score": 68.2,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_29cm_6",
+      "platform_rank": 8,
+      "name": "(10차)FLUFFY FUR JACKET [ DEEP BROWN ]",
+      "brand": "아우로",
+      "platform": "29CM",
+      "price": 233000,
+      "discount_rate": 0,
+      "img_url": "https://img.29cm.co.kr/item/202611/11f1e167a1a4d097b7a82fb2b2da13c4.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4277703",
+      "base_wish": 6600,
+      "brand_pop": 78,
+      "view_count": 30800,
+      "cart_count": 2280,
+      "is_preorder": false,
+      "seasonality_match": 88,
+      "competitor_avg_price": 267950,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 6위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.2,
+      "success_prob": 90,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 6,
+      "prediction_momentum_score": 67.1,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_ms_4",
+      "platform_rank": 9,
+      "name": "여성용 푸마 x 하이록스 파워모드 탱크탑 - 푸마 블랙 / 529254-01",
+      "brand": "푸마",
+      "platform": "무신사",
+      "price": 34790,
+      "img_url": "https://image.msscdn.net/images/goods_img/20260622/6711043/6711043_17824401610478_500.jpg",
+      "product_url": "https://www.musinsa.com/products/6711043",
+      "review_count": 3,
+      "base_wish": 3200,
+      "brand_pop": 84,
+      "view_count": 41200,
+      "cart_count": 3120,
+      "is_preorder": false,
+      "seasonality_match": 90,
+      "competitor_avg_price": 40009,
+      "tags": [
+        "#여성의류",
+        "#무신사",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "무신사 여성 랭킹(실시간) 4위",
+        "api.musinsa.com 스냅샷"
+      ],
+      "ai_summary": [
+        "공개 랭킹 API 기준 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.4,
+      "success_prob": 92,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "musinsa_ranking_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 4,
+      "prediction_momentum_score": 66.6,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_ms_5",
+      "platform_rank": 10,
+      "name": "Bunny ribbon halter top, Ivory",
+      "brand": "클리시어",
+      "platform": "무신사",
+      "price": 64300,
+      "img_url": "https://image.msscdn.net/images/goods_img/20261118/7825228/7825228_17954136756385_500.jpg",
+      "product_url": "https://www.musinsa.com/products/7825228",
+      "review_count": 7,
+      "base_wish": 4800,
+      "brand_pop": 81,
+      "view_count": 36000,
+      "cart_count": 2700,
+      "is_preorder": false,
+      "seasonality_match": 89,
+      "competitor_avg_price": 73945,
+      "tags": [
+        "#여성의류",
+        "#무신사",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "무신사 여성 랭킹(실시간) 5위",
+        "api.musinsa.com 스냅샷"
+      ],
+      "ai_summary": [
+        "공개 랭킹 API 기준 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.3,
+      "success_prob": 91,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "musinsa_ranking_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 5,
+      "prediction_momentum_score": 65.5,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_29cm_7",
+      "platform_rank": 11,
+      "name": "[9th]Velvet Capri Pants",
+      "brand": "토르테",
+      "platform": "29CM",
+      "price": 76480,
+      "discount_rate": 33,
+      "img_url": "https://img.29cm.co.kr/item/202612/11f1ef84080913e984ae7bcd376026e1.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4400975",
+      "base_wish": 5700,
+      "brand_pop": 75,
+      "view_count": 25600,
+      "cart_count": 1860,
+      "is_preorder": false,
+      "seasonality_match": 87,
+      "competitor_avg_price": 87952,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 7위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.1,
+      "success_prob": 89,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 7,
+      "prediction_momentum_score": 63.6,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_queenit_7",
+      "platform_rank": 12,
+      "name": "[당일출고] 패딩 방한 모자 윈터패딩모자",
+      "brand": "엘투엘골프",
+      "platform": "퀸잇",
+      "price": 18500,
+      "discount_rate": 63,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/2efbeb6354dc43899702c0b044dac70a.jpg",
+      "product_url": "https://web.queenit.kr/products/2070fec6f14c2cce9dd42fd4456c8912",
+      "review_count": 2244,
+      "review_rating": 4.4,
+      "base_wish": 25000,
+      "brand_pop": 75,
+      "view_count": 25600,
+      "cart_count": 1860,
+      "is_preorder": false,
+      "seasonality_match": 87,
+      "competitor_avg_price": 21275,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 7위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7.1,
+      "success_prob": 89,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 7,
+      "prediction_momentum_score": 62.7,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_queenit_5",
+      "platform_rank": 13,
+      "name": "SNP GOLF 텍티컬 전술 쉴드 밴딩 바지",
+      "brand": "SNPGOLF",
+      "platform": "퀸잇",
+      "price": 29900,
+      "discount_rate": 64,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/75cf3705555d4317903181cc7094b2f5.png",
+      "product_url": "https://web.queenit.kr/products/138507729049452f408a6457686bac44",
+      "review_count": 1,
+      "review_rating": 5,
+      "base_wish": 2200,
+      "brand_pop": 81,
+      "view_count": 36000,
+      "cart_count": 2700,
+      "is_preorder": false,
+      "seasonality_match": 89,
+      "competitor_avg_price": 34385,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 5위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7.3,
+      "success_prob": 91,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 5,
+      "prediction_momentum_score": 61.9,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_queenit_9",
+      "platform_rank": 14,
+      "name": "벨로아 여성 후드집업 (FI4FTF6663FCGY, FI4FTF6663FRBN)",
+      "brand": "휠라",
+      "platform": "퀸잇",
+      "price": 19000,
+      "discount_rate": 67,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/97f5a32dbbcb412793e45304b5737805.jpg",
+      "product_url": "https://web.queenit.kr/products/e38f0ebc62eede962c093bd73d03235c",
+      "review_count": 5,
+      "review_rating": 4.2,
+      "base_wish": 3000,
+      "brand_pop": 69,
+      "view_count": 15200,
+      "cart_count": 1020,
+      "is_preorder": false,
+      "seasonality_match": 85,
+      "competitor_avg_price": 21850,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 9위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 6.8,
+      "success_prob": 87,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 9,
+      "prediction_momentum_score": 56.8,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)",
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장) · 초가을 시즌 키워드",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_29cm_9",
+      "platform_rank": 15,
+      "name": "[9th] Ski Raglan Long Top - Ivory(Grey)",
+      "brand": "썸웨어버터",
+      "platform": "29CM",
+      "price": 48300,
+      "discount_rate": 30,
+      "img_url": "https://img.29cm.co.kr/item/202612/11f1f374d017e9d8978385cbc790dc00.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4402706",
+      "base_wish": 3900,
+      "brand_pop": 69,
+      "view_count": 15200,
+      "cart_count": 1020,
+      "is_preorder": false,
+      "seasonality_match": 85,
+      "competitor_avg_price": 55545,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 9위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 6.8,
+      "success_prob": 87,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 9,
+      "prediction_momentum_score": 56.4,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_29cm_1",
+      "platform_rank": 16,
+      "name": "러블리 부클 반팔 니트 가디건 (GQDCK009D)",
+      "brand": "지지피엑스",
+      "platform": "29CM",
+      "price": 24900,
+      "discount_rate": 77,
+      "img_url": "https://img.29cm.co.kr/item/202612/11f1f9d7d2581aaca02e9da2f56923d9.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4437583",
+      "base_wish": 11100,
+      "brand_pop": 93,
+      "view_count": 56800,
+      "cart_count": 4380,
+      "is_preorder": false,
+      "seasonality_match": 93,
+      "competitor_avg_price": 28635,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 1위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.8,
+      "success_prob": 95,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 1,
+      "prediction_momentum_score": 53.4,
+      "prediction_signals": [
+        "순위 +4계단↑(7일)",
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "순위 +4계단↑(7일) · 초가을 시즌 키워드",
+      "prediction_velocity_delta": 4,
+      "prediction_growth_pct": null,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_29cm_10",
+      "platform_rank": 17,
+      "name": "[MD 추천] 루베리 플라워 여성 잠옷 세트 홈웨어 파자마",
+      "brand": "코즈넉",
+      "platform": "29CM",
+      "price": 26600,
+      "discount_rate": 65,
+      "img_url": "https://img.29cm.co.kr/item/202607/11f18cb72b94ed7b964565305eaeebc3.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4111338",
+      "base_wish": 3000,
+      "brand_pop": 66,
+      "view_count": 10000,
+      "cart_count": 800,
+      "is_preorder": false,
+      "seasonality_match": 84,
+      "competitor_avg_price": 30590,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 10위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 6.7,
+      "success_prob": 86,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 10,
+      "prediction_momentum_score": 52.9,
+      "prediction_signals": [
+        "신규 진입(랭킹 첫 등장)"
+      ],
+      "prediction_hint": "신규 진입(랭킹 첫 등장)",
+      "prediction_velocity_delta": null,
+      "prediction_growth_pct": null,
+      "prediction_is_new": true,
+      "roem_copy_priority": true
+    },
+    {
+      "id": "rank_today_queenit_1",
+      "platform_rank": 18,
+      "name": "메이르 하이넥 니트 상하의 세트_ME3ST003",
+      "brand": "리블리크",
+      "platform": "퀸잇",
+      "price": 39900,
+      "discount_rate": 78,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/5c639f4cb5c54348a869708d144bdcf6.jpg",
+      "product_url": "https://web.queenit.kr/products/f50bc9b3a18470ad071ebf925d42cc19",
+      "review_count": 232,
+      "review_rating": 4.4,
+      "base_wish": 25000,
+      "brand_pop": 93,
+      "view_count": 56800,
+      "cart_count": 4380,
+      "is_preorder": false,
+      "seasonality_match": 93,
+      "competitor_avg_price": 45885,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 1위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7.8,
+      "success_prob": 95,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 1,
+      "prediction_momentum_score": 31.1,
+      "prediction_signals": [
+        "순위 +1계단↑(7일)",
+        "초가을 시즌 키워드",
+        "리뷰 +18%↑"
+      ],
+      "prediction_hint": "순위 +1계단↑(7일) · 초가을 시즌 키워드",
+      "prediction_velocity_delta": 1,
+      "prediction_growth_pct": 18,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_29cm_2",
+      "platform_rank": 19,
+      "name": "[강문경 PICK]  에센셜 딥 브이넥 니트 7color",
+      "brand": "더니트컴퍼니",
+      "platform": "29CM",
+      "price": 29950,
+      "discount_rate": 50,
+      "img_url": "https://img.29cm.co.kr/item/202612/11f1f8ea492a23a295f97ba9ac83587a.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4386401",
+      "base_wish": 10200,
+      "brand_pop": 90,
+      "view_count": 51600,
+      "cart_count": 3960,
+      "is_preorder": false,
+      "seasonality_match": 92,
+      "competitor_avg_price": 34443,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 2위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.7,
+      "success_prob": 94,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 2,
+      "prediction_momentum_score": 29.4,
+      "prediction_signals": [
+        "순위 +1계단↑(7일)",
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "순위 +1계단↑(7일) · 초가을 시즌 키워드",
+      "prediction_velocity_delta": 1,
+      "prediction_growth_pct": null,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_1",
+      "platform_rank": 20,
+      "name": "[WOMEN] 타즈먼 II_Tasman II_1174470-CHE",
+      "brand": "어그",
+      "platform": "W컨셉",
+      "price": 198000,
+      "discount_rate": 0,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/33/307406033_IN14900.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/307406033",
+      "base_wish": 5588,
+      "review_count": 512,
+      "review_rating": 5,
+      "brand_pop": 93,
+      "view_count": 56800,
+      "cart_count": 4380,
+      "is_preorder": false,
+      "seasonality_match": 93,
+      "competitor_avg_price": 227700,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 1위",
+        "찜 5,588 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7.8,
+      "success_prob": 95,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 1,
+      "prediction_momentum_score": 20.9,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 1,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_6",
+      "platform_rank": 21,
+      "name": "소프트 헤어리 딥브이 니트 아이보리 VW625",
+      "brand": "브아빗포우먼",
+      "platform": "W컨셉",
+      "price": 48300,
+      "discount_rate": 47,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/15/307670915_DM85833.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/307670915",
+      "base_wish": 21498,
+      "review_count": 922,
+      "review_rating": 4.9,
+      "brand_pop": 78,
+      "view_count": 30800,
+      "cart_count": 2280,
+      "is_preorder": false,
+      "seasonality_match": 88,
+      "competitor_avg_price": 55545,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 6위",
+        "찜 21,498 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7.2,
+      "success_prob": 90,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 6,
+      "prediction_momentum_score": 20.1,
+      "prediction_signals": [
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "초가을 시즌 키워드",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 0,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_2",
+      "platform_rank": 22,
+      "name": "[단독] 리버시블퍼자켓 J1RF720D",
+      "brand": "쥬시쥬디",
+      "platform": "W컨셉",
+      "price": 168000,
+      "discount_rate": 43,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/06/308943106_XT99223.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/308943106",
+      "base_wish": 9344,
+      "review_count": 216,
+      "review_rating": 4.8,
+      "brand_pop": 90,
+      "view_count": 51600,
+      "cart_count": 3960,
+      "is_preorder": false,
+      "seasonality_match": 92,
+      "competitor_avg_price": 193200,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 2위",
+        "찜 9,344 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7.7,
+      "success_prob": 94,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 2,
+      "prediction_momentum_score": 19.3,
+      "prediction_signals": [
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "초가을 시즌 키워드",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 2,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_7",
+      "platform_rank": 23,
+      "name": "(우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR",
+      "brand": "수아레 우먼",
+      "platform": "W컨셉",
+      "price": 93654,
+      "discount_rate": 37,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/97/309050097_VX46172.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/309050097",
+      "base_wish": 18672,
+      "review_count": 828,
+      "review_rating": 4.9,
+      "brand_pop": 75,
+      "view_count": 25600,
+      "cart_count": 1860,
+      "is_preorder": false,
+      "seasonality_match": 87,
+      "competitor_avg_price": 107702,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 7위",
+        "찜 18,672 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7.1,
+      "success_prob": 89,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 7,
+      "prediction_momentum_score": 17.7,
+      "prediction_signals": [
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "초가을 시즌 키워드",
+      "prediction_velocity_delta": -1,
+      "prediction_growth_pct": 1,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_queenit_6",
+      "platform_rank": 24,
+      "name": "[3컬러] 남성 중헤비 보온 후드 패딩 겨울 등산 자켓 2264JK786M",
+      "brand": "콜핑",
+      "platform": "퀸잇",
+      "price": 35900,
+      "discount_rate": 72,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/15dadf9380c54666a55015022a737ff0.jpg",
+      "product_url": "https://web.queenit.kr/products/5fa24d7b33556ea780c6a38f8ba82216",
+      "review_count": 33,
+      "review_rating": 4.5,
+      "base_wish": 8600,
+      "brand_pop": 78,
+      "view_count": 30800,
+      "cart_count": 2280,
+      "is_preorder": false,
+      "seasonality_match": 88,
+      "competitor_avg_price": 41285,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 6위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7.2,
+      "success_prob": 90,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 6,
+      "prediction_momentum_score": 16.9,
+      "prediction_signals": [
+        "초가을 시즌 키워드",
+        "리뷰 +18%↑"
+      ],
+      "prediction_hint": "초가을 시즌 키워드 · 리뷰 +18%↑",
+      "prediction_velocity_delta": -1,
+      "prediction_growth_pct": 18,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_29cm_4",
+      "platform_rank": 25,
+      "name": "BOUCLE FLEECE ROUNDING PANTS_20COLOR",
+      "brand": "파르티멘토 우먼",
+      "platform": "29CM",
+      "price": 35790,
+      "discount_rate": 36,
+      "img_url": "https://img.29cm.co.kr/item/202610/11f1d2a304f0ad9baa2d852cfff51d37.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4290714",
+      "base_wish": 8400,
+      "brand_pop": 84,
+      "view_count": 41200,
+      "cart_count": 3120,
+      "is_preorder": false,
+      "seasonality_match": 90,
+      "competitor_avg_price": 41159,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 4위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.4,
+      "success_prob": 92,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 4,
+      "prediction_momentum_score": 15,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": -2,
+      "prediction_growth_pct": null,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_29cm_5",
+      "platform_rank": 26,
+      "name": "[uni] 티세르 FW 신상 피치기모 긴팔 잠옷 파자마 모음전 16colors",
+      "brand": "티세르",
+      "platform": "29CM",
+      "price": 18550,
+      "discount_rate": 69,
+      "img_url": "https://img.29cm.co.kr/item/202609/11f1bca13dc4cc378aaed1e3d2530fcb.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4229975",
+      "base_wish": 7500,
+      "brand_pop": 81,
+      "view_count": 36000,
+      "cart_count": 2700,
+      "is_preorder": false,
+      "seasonality_match": 89,
+      "competitor_avg_price": 21333,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 5위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7.3,
+      "success_prob": 91,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 5,
+      "prediction_momentum_score": 14.8,
+      "prediction_signals": [
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "초가을 시즌 키워드",
+      "prediction_velocity_delta": -4,
+      "prediction_growth_pct": null,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_queenit_4",
+      "platform_rank": 27,
+      "name": "[당일출고] 겨울 여성골프모자 방한 방울 귀달이 귀마개 털 엘투엘 골프모자 노블이어윈터캡",
+      "brand": "엘투엘골프",
+      "platform": "퀸잇",
+      "price": 27500,
+      "discount_rate": 60,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/3fc2c5230b1444148af2170b39882b45.jpg",
+      "product_url": "https://web.queenit.kr/products/6470575350f52190a9a02ada714975ed",
+      "review_count": 387,
+      "review_rating": 4.5,
+      "base_wish": 25000,
+      "brand_pop": 84,
+      "view_count": 41200,
+      "cart_count": 3120,
+      "is_preorder": false,
+      "seasonality_match": 90,
+      "competitor_avg_price": 31625,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 4위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7.4,
+      "success_prob": 92,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 4,
+      "prediction_momentum_score": 14.4,
+      "prediction_signals": [
+        "리뷰 +7%↑"
+      ],
+      "prediction_hint": "리뷰 +7%↑",
+      "prediction_velocity_delta": -3,
+      "prediction_growth_pct": 7,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_3",
+      "platform_rank": 28,
+      "name": "[단독][유디PICK] 잇미샤 하이넥 캐시미어 블랜디드 핸드메이드 코트 ITQAZHL720",
+      "brand": "잇미샤",
+      "platform": "W컨셉",
+      "price": 253664,
+      "discount_rate": 36,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/37/309001237_DB92227.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/309001237",
+      "base_wish": 3767,
+      "review_count": 21,
+      "review_rating": 5,
+      "brand_pop": 87,
+      "view_count": 46400,
+      "cart_count": 3540,
+      "is_preorder": false,
+      "seasonality_match": 91,
+      "competitor_avg_price": 291714,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 3위",
+        "찜 3,767 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7.6,
+      "success_prob": 93,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 3,
+      "prediction_momentum_score": 12.2,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 0,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_10",
+      "platform_rank": 29,
+      "name": "[단독]NOA LARGE 3COLORS",
+      "brand": "모노로우",
+      "platform": "W컨셉",
+      "price": 132300,
+      "discount_rate": 30,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/43/308229643_BN74541.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/308229643",
+      "base_wish": 25111,
+      "review_count": 895,
+      "review_rating": 4.9,
+      "brand_pop": 66,
+      "view_count": 10000,
+      "cart_count": 800,
+      "is_preorder": false,
+      "seasonality_match": 84,
+      "competitor_avg_price": 152145,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 10위",
+        "찜 25,111 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 6.7,
+      "success_prob": 86,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 10,
+      "prediction_momentum_score": 11.2,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 0,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_4",
+      "platform_rank": 30,
+      "name": "리베로 터치 밴드형 기저귀 (3단계 40매 x 3팩) 총 120매",
+      "brand": "리베로",
+      "platform": "W컨셉",
+      "price": 48000,
+      "discount_rate": 51,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/11/308615711_UW78317.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/308615711",
+      "base_wish": 257,
+      "review_count": 53,
+      "review_rating": 5,
+      "brand_pop": 84,
+      "view_count": 41200,
+      "cart_count": 3120,
+      "is_preorder": false,
+      "seasonality_match": 90,
+      "competitor_avg_price": 55200,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 4위",
+        "찜 257 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7.4,
+      "success_prob": 92,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 4,
+      "prediction_momentum_score": 11.1,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 0,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_5",
+      "platform_rank": 31,
+      "name": "Fluffy Long Mustang Coat_2color",
+      "brand": "레테라",
+      "platform": "W컨셉",
+      "price": 206280,
+      "discount_rate": 42,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/76/309046276_AX17349.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/309046276",
+      "base_wish": 3199,
+      "review_count": 48,
+      "review_rating": 5,
+      "brand_pop": 81,
+      "view_count": 36000,
+      "cart_count": 2700,
+      "is_preorder": false,
+      "seasonality_match": 89,
+      "competitor_avg_price": 237222,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 5위",
+        "찜 3,199 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7.3,
+      "success_prob": 91,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 5,
+      "prediction_momentum_score": 9.5,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 0,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_queenit_8",
+      "platform_rank": 32,
+      "name": "[1+1+1] 러빙유 컬러 립글로우 립밤 7컬러/ 촉촉한 고발색 립글로스/ 맥퀸뉴욕",
+      "brand": "MQNY",
+      "platform": "퀸잇",
+      "price": 14900,
+      "discount_rate": 64,
+      "img_url": "https://image.queenit.kr/product/asset/v1/upload/d93e2afb57944418ae881c50f5a068e4.jpg",
+      "product_url": "https://web.queenit.kr/products/521254c094708b55aaef83e69f465b8d",
+      "review_count": 279,
+      "review_rating": 4.5,
+      "base_wish": 25000,
+      "brand_pop": 72,
+      "view_count": 20400,
+      "cart_count": 1440,
+      "is_preorder": false,
+      "seasonality_match": 86,
+      "competitor_avg_price": 17135,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 8위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 7,
+      "success_prob": 88,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 8,
+      "prediction_momentum_score": 9,
+      "prediction_signals": [
+        "리뷰 +9%↑"
+      ],
+      "prediction_hint": "리뷰 +9%↑",
+      "prediction_velocity_delta": -4,
+      "prediction_growth_pct": 9,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_29cm_8",
+      "platform_rank": 33,
+      "name": "[10th]Velvet Shirring Flare Skirt Cream",
+      "brand": "토르테",
+      "platform": "29CM",
+      "price": 87500,
+      "discount_rate": 30,
+      "img_url": "https://img.29cm.co.kr/item/202612/11f1ef84ff22d40b84aed77889d9b2c2.jpg",
+      "product_url": "https://www.29cm.co.kr/products/4400990",
+      "base_wish": 4800,
+      "brand_pop": 72,
+      "view_count": 20400,
+      "cart_count": 1440,
+      "is_preorder": false,
+      "seasonality_match": 86,
+      "competitor_avg_price": 100625,
+      "tags": [
+        "#여성의류",
+        "#29CM",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "29CM 여성의류 베스트(실시간) 8위",
+        "display-bff-api 스냅샷"
+      ],
+      "ai_summary": [
+        "29CM 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·조회·장바구니 수치는 추정 보조지표입니다(실측 아님)."
+      ],
+      "cart_ratio": 7,
+      "success_prob": 88,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "29cm_best_api",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 8,
+      "prediction_momentum_score": 6.4,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": null,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_queenit_10",
+      "platform_rank": 34,
+      "name": "[5종 택1] 중경량 패딩 여성 5컬러 택1",
+      "brand": "캘빈클라인",
+      "platform": "퀸잇",
+      "price": 59100,
+      "discount_rate": 57,
+      "img_url": "https://image.queenit.kr/asset/v1/upload/d79853219208408aabf2696d838f2965.png",
+      "product_url": "https://web.queenit.kr/products/1c5c7edc390a96eaab5a0de770996429",
+      "review_count": 75,
+      "review_rating": 4.5,
+      "base_wish": 17000,
+      "brand_pop": 66,
+      "view_count": 10000,
+      "cart_count": 800,
+      "is_preorder": false,
+      "seasonality_match": 84,
+      "competitor_avg_price": 67965,
+      "tags": [
+        "#여성의류",
+        "#퀸잇",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "퀸잇 랭킹(실시간) 10위",
+        "api.queenit.kr 수확"
+      ],
+      "ai_summary": [
+        "퀸잇 랭킹 페이지 수확 스냅샷입니다.",
+        "리뷰수·평점은 실측, 찜·조회·장바구니는 추정입니다."
+      ],
+      "cart_ratio": 6.7,
+      "success_prob": 86,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "queenit_ranking_harvest",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 10,
+      "prediction_momentum_score": 5.2,
+      "prediction_signals": [
+        "리뷰 +9%↑"
+      ],
+      "prediction_hint": "리뷰 +9%↑",
+      "prediction_velocity_delta": -3,
+      "prediction_growth_pct": 9,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_8",
+      "platform_rank": 35,
+      "name": "셀비 포켓 스트레이트 데님 팬츠_2COLORS",
+      "brand": "아티드",
+      "platform": "W컨셉",
+      "price": 54950,
+      "discount_rate": 50,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/33/308834633_OG16288.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/308834633",
+      "base_wish": 495,
+      "review_count": 27,
+      "review_rating": 5,
+      "brand_pop": 72,
+      "view_count": 20400,
+      "cart_count": 1440,
+      "is_preorder": false,
+      "seasonality_match": 86,
+      "competitor_avg_price": 63192,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 8위",
+        "찜 495 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 7,
+      "success_prob": 88,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 8,
+      "prediction_momentum_score": 4.8,
+      "prediction_signals": [],
+      "prediction_hint": "조합 신호 기준",
+      "prediction_velocity_delta": -5,
+      "prediction_growth_pct": 0,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    },
+    {
+      "id": "rank_today_wconcept_9",
+      "platform_rank": 36,
+      "name": "[SET]클라우드니트 투웨이 집업  후디 + 라운지 팬츠 셋업",
+      "brand": "누오라",
+      "platform": "W컨셉",
+      "price": 129900,
+      "discount_rate": 22,
+      "img_url": "https://product-image.wconcept.co.kr/productimg/image/img1/84/309278084_HK58926.jpg",
+      "product_url": "https://m.wconcept.co.kr/Product/309278084",
+      "base_wish": 3811,
+      "review_count": 70,
+      "review_rating": 4.6,
+      "brand_pop": 69,
+      "view_count": 15200,
+      "cart_count": 1020,
+      "is_preorder": false,
+      "seasonality_match": 85,
+      "competitor_avg_price": 149385,
+      "tags": [
+        "#여성의류",
+        "#W컨셉",
+        "#오늘랭킹"
+      ],
+      "key_details": [
+        "[떡상 후보] 순위상승·관심급증·신상침투 조합",
+        "W컨셉 여성 일간 베스트(실시간) 9위",
+        "찜 3,811 · display-bff 스냅샷"
+      ],
+      "ai_summary": [
+        "W컨셉 베스트 API 기준 실시간 스냅샷입니다.",
+        "찜·리뷰는 실측, 조회·장바구니는 추정 보조지표입니다."
+      ],
+      "cart_ratio": 6.8,
+      "success_prob": 87,
+      "production_alert": false,
+      "gender": "women",
+      "audience": "adult",
+      "data_source": "seed_pdp_refresh",
+      "metrics_estimated": true,
+      "estimated_fields": [
+        "base_wish",
+        "brand_pop",
+        "view_count",
+        "cart_count",
+        "competitor_avg_price",
+        "cart_ratio",
+        "success_prob",
+        "seasonality_match"
+      ],
+      "_prediction_sources": [
+        "ranking"
+      ],
+      "source_rank": 9,
+      "prediction_momentum_score": 4.3,
+      "prediction_signals": [
+        "초가을 시즌 키워드"
+      ],
+      "prediction_hint": "초가을 시즌 키워드",
+      "prediction_velocity_delta": 0,
+      "prediction_growth_pct": 0,
+      "prediction_is_new": false,
+      "roem_copy_priority": false
+    }
+  ],
   "2026.12.30": [
     {
       "id": "rank_today_wconcept_6",
